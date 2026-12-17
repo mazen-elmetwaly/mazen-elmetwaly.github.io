@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mazen Mohamed Elmetwaly — Developer & Video Editor</title>
+<meta name="description" content="Portfolio of Mazen Mohamed Elmetwaly: full stack developer, AI builder and video editor from Egypt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#0b0d12; --panel:#12151d; --line:#222838; --text:#e8ebf2; --muted:#8a93a8;
+--accent:#5eead4; --accent2:#a78bfa;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Space Grotesk',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.mono{font-family:'JetBrains Mono',monospace}
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(11,13,18,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-weight:700;letter-spacing:.5px}
+.logo span{color:var(--accent)}
+.links{display:flex;gap:22px;font-size:.92rem;color:var(--muted)}
+.links a:hover{color:var(--text)}
+/* hero */
+.hero{padding:110px 0 90px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:520px;height:520px;right:-120px;top:-80px;
+background:radial-gradient(circle,rgba(167,139,250,.22),transparent 65%);pointer-events:none}
+.tag{display:inline-block;font-size:.8rem;color:var(--accent);border:1px solid rgba(94,234,212,.35);padding:5px 12px;border-radius:99px;margin-bottom:22px}
+h1{font-size:clamp(2.4rem,7vw,4.4rem);line-height:1.05;font-weight:700;margin-bottom:20px}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:560px;color:var(--muted);font-size:1.1rem;margin-bottom:34px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:10px;font-weight:500;border:1px solid var(--line);transition:.2s}
+.btn.primary{background:var(--accent);color:#0b0d12;border-color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+/* sections */
+section{padding:80px 0;border-top:1px solid var(--line)}
+.label{font-size:.8rem;color:var(--accent);margin-bottom:10px}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:36px}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.skill{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.skill .ico{font-size:1.6rem;margin-bottom:12px}
+.skill h3{font-size:1.1rem;margin-bottom:8px}
+.skill p{color:var(--muted);font-size:.92rem;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.72rem;padding:3px 9px;border-radius:6px;background:#1a1f2b;color:#b8c0d4}
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.proj{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.proj:hover{border-color:var(--accent);transform:translateY(-4px)}
+.proj .body{padding:20px;display:flex;flex-direction:column;flex:1}
+.proj h3{margin-bottom:8px}
+.proj p{color:var(--muted);font-size:.92rem;margin-bottom:14px;flex:1}
+.proj .row{display:flex;gap:16px;margin-top:14px;font-size:.88rem}
+.proj .row a{color:var(--accent)}
+/* about */
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}
+.about p{color:var(--muted);margin-bottom:16px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.stat b{display:block;font-size:1.8rem;color:var(--accent)}
+.stat span{font-size:.85rem;color:var(--muted)}
+/* contact */
+.contact{text-align:center}
+.contact p{color:var(--muted);max-width:520px;margin:0 auto 30px}
+.socials{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}
+footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s ease}
+.reveal.show{opacity:1;transform:none}
+@media (max-width:720px){
+.links{display:none}
+.about{grid-template-columns:1fr}
+.hero{padding:80px 0 60px}
+}
+</style>
+</head>
+<body>
+<nav>
+<div class="wrap">
+<a href="#" class="logo mono">&lt;MAZEN<span>/</span>&gt;</a>
+<div class="links">
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<div class="tag mono">● Available for freelance & internships</div>
+<h1>Hi, I'm Mazen.<br><span class="grad">I build websites, AI tools and videos.</span></h1>
+<p>Full stack developer and video editor from Egypt. I turn ideas into fast websites, smart AI-powered apps and edits that keep people watching.</p>
+<div class="btns">
+<a href="#projects" class="btn primary">See my work</a>
+<a href="#contact" class="btn">Hire me</a>
+</div>
+</div>
+</header>
+<section id="skills">
+<div class="wrap">
+<div class="label mono">// what I do</div>
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill reveal">
+<div class="ico">🌐</div>
+<h3>Web Development</h3>
+<p>Responsive, fast websites and landing pages for businesses.</p>
+<div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">React</span><span class="chip">Tailwind</span></div>
+</div>
+<div class="skill reveal">
+<div class="ico">⚙️</div>
+<h3>Full Stack</h3>
+<p>Back ends, databases and APIs that make apps actually work.</p>
+<div class="chips"><span class="chip">PHP</span><span class="chip">Node.js</span><span class="chip">SQL</span><span class="chip">REST APIs</span></div>
+</div>
+<div class="skill reveal">
+<div class="ico">🤖</div>
+<h3>AI Integration</h3>
+<p>Chatbots, automations and apps built on top of modern AI models.</p>
+<div class="chips"><span class="chip">Python</span><span class="chip">LLM APIs</span><span class="chip">Prompting</span><span class="chip">Automation</span></div>
+</div>
+<div class="skill reveal">
+<div class="ico">🎬</div>
+<h3>Video Editing</h3>
+<p>Short-form reels, YouTube edits, motion text and color grading.</p>
+<div class="chips"><span class="chip">Premiere Pro</span><span class="chip">After Effects</span><span class="chip">CapCut</span><span class="chip">DaVinci</span></div>
+</div>
+</div>
+</div>
+</section>
+<section id="projects">
+<div class="wrap">
+<div class="label mono">// selected work</div>
+<h2>Projects</h2>
+<div class="projects">
+<article class="proj reveal">
+<div class="body">
+<h3>PlumSMP Punishments Dashboard</h3>
+<p>A web dashboard for the PlumSMP server that shows player punishments in a clean, searchable interface.</p>
+<div class="chips"><span class="chip">PHP</span><span class="chip">Web</span></div>
+<div class="row"><a href="https://github.com/1fearness1/PlumSMP-Dashboard-Web" target="_blank">Code ↗</a></div>
+</div>
+</article>
+<article class="proj reveal">
+<div class="body">
+<h3>Apex Portfolio</h3>
+<p>Codebase for a portfolio website project.</p>
+<div class="chips"><span class="chip">Web</span></div>
+<div class="row"><a href="https://github.com/1fearness1/apex-portfolio-web" target="_blank">Code ↗</a></div>
+</div>
+</article>
+<article class="proj reveal">
+<div class="body">
+<h3>More on GitHub</h3>
+<p>New projects are added regularly. Browse all my repositories.</p>
+<div class="row"><a href="https://github.com/1fearness1?tab=repositories" target="_blank">View my GitHub ↗</a></div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section id="about">
+<div class="wrap about">
+<div>
+<div class="label mono">// about me</div>
+<h2>About</h2>
+<p>I'm a student developer from Egypt who started coding because I wanted to build things, not just use them. Since then I've taught myself web development, back-end systems, AI tools and video editing.</p>
+<p>I learn fast, I ship real projects, and I care about the details: clean code, fast pages and edits that feel smooth.</p>
+<p>Right now I'm looking for freelance projects and internships where I can learn from a team and deliver real value.</p>
+</div>
+<div class="stats">
+<div class="stat reveal"><b>4</b><span>Core skill areas</span></div>
+<div class="stat reveal"><b>AR/EN</b><span>Languages</span></div>
+<div class="stat reveal"><b>EG</b><span>Based in Egypt</span></div>
+<div class="stat reveal"><b>24h</b><span>Reply time</span></div>
+</div>
+</div>
+</section>
+<section id="contact" class="contact">
+<div class="wrap">
+<div class="label mono">// let's talk</div>
+<h2>Got a project?</h2>
+<p>Need a website, an AI tool or a video edited? Send me a message and I'll get back to you.</p>
+<a href="mailto:mazen.mohamed.swim@gmail.com" class="btn primary">mazen.mohamed.swim@gmail.com</a>
+<div class="socials">
+<a class="btn" href="https://github.com/1fearness1" target="_blank">GitHub</a>
+</div>
+</div>
+</section>
+<footer>
+<div class="wrap mono">© <span id="y"></span> Mazen Mohamed Elmetwaly · Built from scratch</div>
+</footer>
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+const io = new IntersectionObserver(es => es.forEach(e => {
+if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); }
+}), {threshold: .12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
